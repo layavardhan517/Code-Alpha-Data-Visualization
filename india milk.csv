@@ -1,0 +1,301 @@
+State,Cow_Breed,Milk_Production_Litres,Cattle_Count,Year
+Telangana,Tharparkar,404940,18909,2020
+Bihar,Kankrej,314690,54694,2025
+Gujarat,Hallikar,65890,34471,2017
+Madhya Pradesh,Gir,366505,84872,2018
+Andhra Pradesh,Kangayam,451547,32925,2016
+Uttar Pradesh,Gir,47598,78763,2015
+Odisha,Tharparkar,248797,36179,2024
+Andhra Pradesh,Gir,187678,90662,2015
+Madhya Pradesh,Sahiwal,170774,47597,2021
+Gujarat,Gir,159040,30061,2021
+Punjab,Tharparkar,18765,44198,2024
+Punjab,Sahiwal,170409,86043,2022
+Punjab,Deoni,60007,29940,2023
+Punjab,Tharparkar,158596,48123,2021
+Madhya Pradesh,Kankrej,88376,89129,2019
+Tamil Nadu,Tharparkar,437845,6906,2020
+Punjab,Red Sindhi,314505,88212,2020
+Gujarat,Deoni,375606,70700,2023
+Rajasthan,Gir,217809,46633,2019
+Rajasthan,Kankrej,210904,33845,2020
+West Bengal,Kangayam,261740,17851,2019
+Karnataka,Kangayam,133113,28529,2025
+Uttar Pradesh,Hallikar,162429,13049,2022
+Tamil Nadu,Hariana,467817,75586,2017
+Haryana,Hallikar,265871,7294,2016
+Maharashtra,Hariana,114407,87593,2021
+West Bengal,Kangayam,64204,47230,2017
+West Bengal,Red Sindhi,302938,42691,2023
+Telangana,Red Sindhi,257230,56309,2020
+Tamil Nadu,Tharparkar,363219,54666,2023
+Bihar,Kangayam,110350,28230,2023
+Telangana,Deoni,237579,40569,2015
+Rajasthan,Deoni,85306,28221,2015
+Maharashtra,Hariana,12689,14240,2015
+Tamil Nadu,Sahiwal,322733,71420,2015
+Kerala,Hariana,337810,70835,2021
+Maharashtra,Ongole,188301,75764,2018
+Punjab,Gir,103374,12568,2018
+Punjab,Hallikar,317237,16459,2015
+Odisha,Kankrej,292659,91147,2018
+Kerala,Tharparkar,442896,19645,2023
+Madhya Pradesh,Sahiwal,422252,71119,2016
+Rajasthan,Kangayam,70532,18463,2020
+Telangana,Hallikar,314321,12663,2017
+Kerala,Gir,30498,95678,2023
+Bihar,Hariana,36607,83803,2019
+Odisha,Gir,340878,23430,2023
+Odisha,Tharparkar,297462,65543,2018
+Odisha,Kangayam,220389,60826,2019
+Madhya Pradesh,Hariana,359065,59356,2018
+Haryana,Tharparkar,246551,12091,2023
+Gujarat,Hariana,151295,77983,2021
+Tamil Nadu,Kangayam,21083,57906,2023
+Madhya Pradesh,Tharparkar,246249,38554,2019
+Tamil Nadu,Tharparkar,217344,76039,2021
+Maharashtra,Hariana,43282,88966,2021
+Karnataka,Deoni,103246,28401,2018
+Kerala,Ongole,9537,6081,2016
+Odisha,Hallikar,121754,54215,2020
+Tamil Nadu,Kangayam,39956,70202,2015
+West Bengal,Red Sindhi,412640,83701,2017
+Gujarat,Ongole,211967,79941,2018
+Gujarat,Gir,456769,55834,2017
+Rajasthan,Hariana,243150,55765,2023
+Odisha,Ongole,449516,19329,2023
+Andhra Pradesh,Ongole,248083,5895,2016
+Haryana,Sahiwal,420435,10668,2017
+West Bengal,Gir,328137,99598,2019
+Tamil Nadu,Tharparkar,31839,35409,2018
+Maharashtra,Ongole,163263,33494,2024
+Rajasthan,Red Sindhi,442626,92652,2016
+Kerala,Hariana,6945,16014,2025
+Karnataka,Ongole,6266,59969,2023
+West Bengal,Gir,393419,4586,2017
+Gujarat,Deoni,437402,15312,2023
+Andhra Pradesh,Deoni,351083,32478,2019
+Gujarat,Sahiwal,174354,75360,2025
+Madhya Pradesh,Gir,228181,6894,2024
+Uttar Pradesh,Ongole,76496,40805,2024
+Tamil Nadu,Hallikar,80831,79114,2022
+Karnataka,Red Sindhi,25345,91916,2022
+Punjab,Tharparkar,64266,90204,2015
+Karnataka,Deoni,131036,72423,2021
+Andhra Pradesh,Hallikar,166652,73395,2022
+Gujarat,Deoni,271551,84052,2024
+Haryana,Gir,51139,39198,2018
+Maharashtra,Gir,301611,27863,2024
+Gujarat,Hariana,168116,79707,2024
+Andhra Pradesh,Tharparkar,132674,49262,2024
+Madhya Pradesh,Sahiwal,492938,47746,2018
+Gujarat,Sahiwal,425435,45827,2025
+West Bengal,Sahiwal,308041,38000,2015
+Andhra Pradesh,Ongole,129567,90655,2023
+Andhra Pradesh,Gir,408136,27150,2015
+Gujarat,Gir,428057,32369,2020
+Haryana,Deoni,34967,72654,2023
+Gujarat,Hallikar,251198,53905,2016
+Bihar,Sahiwal,415544,84136,2021
+Uttar Pradesh,Hallikar,392786,54630,2022
+Uttar Pradesh,Sahiwal,29986,91319,2021
+Uttar Pradesh,Sahiwal,144367,58357,2021
+Punjab,Tharparkar,372390,49837,2017
+Uttar Pradesh,Hallikar,137461,89127,2019
+Madhya Pradesh,Sahiwal,294246,67631,2018
+Tamil Nadu,Tharparkar,439586,14264,2023
+Kerala,Sahiwal,342445,99928,2017
+Kerala,Hallikar,185445,22735,2015
+Tamil Nadu,Hariana,210186,17622,2024
+Uttar Pradesh,Ongole,246972,20747,2016
+West Bengal,Red Sindhi,322304,99159,2025
+Maharashtra,Gir,83065,40308,2017
+Karnataka,Deoni,55630,27632,2017
+Telangana,Hariana,390610,98331,2022
+Tamil Nadu,Sahiwal,221721,28183,2020
+Karnataka,Red Sindhi,358085,31049,2024
+Punjab,Hariana,246161,36613,2020
+Bihar,Tharparkar,102191,93307,2020
+Bihar,Deoni,155158,62303,2017
+Madhya Pradesh,Hariana,100245,21946,2021
+Rajasthan,Kangayam,397675,72757,2022
+Uttar Pradesh,Sahiwal,266171,73890,2016
+Odisha,Kangayam,442748,76533,2016
+Odisha,Sahiwal,89248,8019,2015
+Telangana,Deoni,371594,39401,2016
+Punjab,Deoni,402926,83119,2017
+Rajasthan,Tharparkar,401554,27746,2023
+Gujarat,Hallikar,489930,14955,2025
+Telangana,Ongole,277896,25764,2023
+Rajasthan,Kangayam,196176,88886,2019
+Punjab,Gir,320273,15719,2021
+Rajasthan,Kankrej,224485,25401,2016
+Telangana,Gir,130734,81180,2017
+Punjab,Hariana,217116,37409,2015
+Kerala,Red Sindhi,426159,20407,2018
+Odisha,Ongole,494309,27697,2018
+Odisha,Deoni,476825,85568,2017
+Punjab,Gir,450680,23274,2021
+Bihar,Hallikar,276300,10426,2024
+Tamil Nadu,Deoni,395786,28654,2023
+Kerala,Ongole,9435,72898,2022
+Madhya Pradesh,Sahiwal,299508,83974,2023
+Telangana,Ongole,425996,62644,2015
+Odisha,Tharparkar,14951,25100,2022
+Kerala,Gir,345038,93534,2015
+Madhya Pradesh,Hallikar,239684,8109,2022
+Bihar,Ongole,170890,27828,2019
+Odisha,Deoni,244857,7076,2017
+Karnataka,Deoni,61396,62319,2017
+Bihar,Deoni,387937,66309,2019
+Bihar,Deoni,371302,85250,2015
+Tamil Nadu,Red Sindhi,134461,29880,2022
+Tamil Nadu,Deoni,65667,59301,2016
+Haryana,Red Sindhi,485531,29157,2017
+Gujarat,Hallikar,33325,31213,2018
+Odisha,Red Sindhi,213306,33692,2019
+Tamil Nadu,Kankrej,8001,26763,2021
+Maharashtra,Deoni,301984,92255,2022
+Punjab,Sahiwal,121197,65004,2015
+Madhya Pradesh,Hariana,376687,59746,2024
+Tamil Nadu,Kangayam,88405,60340,2015
+Odisha,Hallikar,6794,51675,2024
+Andhra Pradesh,Ongole,454127,70570,2023
+West Bengal,Red Sindhi,200747,54166,2021
+Maharashtra,Ongole,238914,84387,2020
+Odisha,Hariana,20638,94484,2019
+West Bengal,Deoni,448110,76179,2020
+Madhya Pradesh,Ongole,426468,42894,2020
+Karnataka,Red Sindhi,417228,56451,2018
+Rajasthan,Kangayam,12874,15828,2024
+Maharashtra,Ongole,80940,75177,2020
+Haryana,Gir,198427,67711,2018
+Maharashtra,Sahiwal,14279,3436,2017
+Bihar,Sahiwal,45851,80707,2018
+Gujarat,Hariana,248939,24209,2019
+Madhya Pradesh,Red Sindhi,230643,31019,2018
+Bihar,Hallikar,336084,97114,2022
+Telangana,Kankrej,399173,72042,2020
+Rajasthan,Kangayam,171716,51129,2018
+Haryana,Kankrej,276612,59947,2015
+Uttar Pradesh,Ongole,168800,55936,2018
+Punjab,Sahiwal,474017,69506,2024
+Madhya Pradesh,Gir,494313,17887,2019
+Bihar,Gir,366718,13682,2022
+Andhra Pradesh,Hallikar,125063,59374,2021
+Madhya Pradesh,Hariana,392997,99998,2023
+Maharashtra,Kangayam,54097,16241,2020
+Haryana,Gir,298893,67181,2024
+West Bengal,Gir,191788,36207,2020
+Karnataka,Kankrej,162963,16851,2018
+Haryana,Red Sindhi,212502,40499,2023
+Uttar Pradesh,Ongole,438304,7779,2020
+Gujarat,Hariana,187590,32839,2016
+Andhra Pradesh,Gir,457396,24929,2020
+Uttar Pradesh,Deoni,333355,35411,2015
+Maharashtra,Hallikar,359047,76596,2017
+Kerala,Hariana,403167,84555,2021
+Madhya Pradesh,Sahiwal,192963,91921,2023
+Andhra Pradesh,Ongole,12364,68639,2025
+Uttar Pradesh,Kankrej,298081,79890,2024
+Haryana,Ongole,159148,81284,2018
+Rajasthan,Hallikar,317428,69976,2018
+Rajasthan,Kangayam,372660,91797,2019
+Maharashtra,Gir,38924,79343,2020
+Kerala,Gir,334086,46428,2016
+Rajasthan,Deoni,378511,59677,2025
+Tamil Nadu,Hallikar,204289,32080,2022
+West Bengal,Red Sindhi,393290,27281,2022
+Odisha,Ongole,278899,67065,2025
+Odisha,Ongole,186333,20558,2016
+Rajasthan,Hallikar,186942,6987,2018
+Telangana,Tharparkar,110619,62118,2016
+Maharashtra,Tharparkar,455452,52233,2025
+Rajasthan,Deoni,156851,27298,2020
+Haryana,Kankrej,261676,40239,2025
+Odisha,Gir,231151,93174,2015
+Punjab,Sahiwal,71470,29917,2022
+Tamil Nadu,Red Sindhi,25595,24675,2017
+Karnataka,Tharparkar,79380,16678,2021
+Haryana,Ongole,230555,55902,2025
+Telangana,Red Sindhi,229689,9345,2025
+Bihar,Hariana,423480,35710,2018
+Gujarat,Kankrej,19189,21289,2023
+Tamil Nadu,Sahiwal,182151,95533,2022
+Gujarat,Ongole,171384,1887,2021
+Telangana,Kangayam,438525,73954,2018
+Maharashtra,Hallikar,187920,57939,2022
+Odisha,Kangayam,191699,26672,2024
+Andhra Pradesh,Hariana,454564,83327,2015
+Rajasthan,Deoni,142586,38708,2024
+Andhra Pradesh,Kankrej,433934,6339,2021
+Madhya Pradesh,Hariana,428659,97945,2024
+Gujarat,Red Sindhi,90989,72260,2024
+Bihar,Hariana,287976,46049,2016
+Punjab,Deoni,350482,86619,2022
+Gujarat,Red Sindhi,249874,59327,2021
+West Bengal,Kangayam,183963,27703,2025
+Maharashtra,Ongole,77543,78654,2021
+Haryana,Sahiwal,318088,64929,2020
+Bihar,Deoni,338175,91762,2017
+Punjab,Hallikar,290469,7498,2016
+Kerala,Tharparkar,247583,24723,2018
+Odisha,Kankrej,11362,14049,2021
+Odisha,Kankrej,120819,40125,2024
+Kerala,Red Sindhi,90968,32611,2017
+Tamil Nadu,Red Sindhi,310537,75130,2017
+Punjab,Hallikar,220439,82198,2025
+Telangana,Hallikar,168221,51787,2024
+Gujarat,Deoni,105248,39099,2021
+Punjab,Sahiwal,396337,26454,2025
+Tamil Nadu,Sahiwal,413913,83459,2017
+Madhya Pradesh,Hallikar,432409,68600,2018
+Haryana,Red Sindhi,343216,12201,2023
+Uttar Pradesh,Red Sindhi,402236,51318,2023
+West Bengal,Sahiwal,445084,30795,2024
+Rajasthan,Hariana,384423,79951,2019
+West Bengal,Kankrej,494852,29659,2019
+Andhra Pradesh,Red Sindhi,9826,94627,2019
+Karnataka,Deoni,368485,59282,2019
+West Bengal,Deoni,173302,86294,2018
+Punjab,Hallikar,232910,70376,2021
+Telangana,Deoni,160715,35554,2022
+Uttar Pradesh,Kankrej,409248,46024,2021
+Odisha,Tharparkar,135941,80674,2016
+Bihar,Deoni,344026,2576,2020
+Gujarat,Kangayam,248433,55295,2018
+West Bengal,Kangayam,380029,86139,2016
+Tamil Nadu,Tharparkar,297044,50686,2022
+Kerala,Kangayam,420336,53009,2022
+Andhra Pradesh,Kankrej,481779,55446,2020
+Andhra Pradesh,Hariana,383739,74374,2019
+Uttar Pradesh,Kankrej,75877,86026,2023
+Telangana,Deoni,281858,37088,2019
+Madhya Pradesh,Kangayam,243798,73563,2017
+Gujarat,Ongole,321935,61534,2018
+Andhra Pradesh,Deoni,183779,24147,2021
+Gujarat,Kankrej,30834,10725,2022
+Odisha,Hariana,213754,84750,2022
+West Bengal,Kankrej,116591,81022,2019
+Telangana,Deoni,188254,56118,2022
+Odisha,Hallikar,274810,95251,2020
+Maharashtra,Kangayam,431635,61842,2021
+Madhya Pradesh,Hariana,6765,72621,2021
+Andhra Pradesh,Deoni,11273,17442,2017
+West Bengal,Ongole,80569,12993,2024
+Karnataka,Deoni,492809,58920,2018
+Tamil Nadu,Kangayam,273367,4702,2015
+Uttar Pradesh,Hallikar,91504,18094,2017
+Kerala,Red Sindhi,414910,11869,2024
+Maharashtra,Sahiwal,142807,32985,2017
+Karnataka,Hariana,185572,90054,2024
+Tamil Nadu,Gir,30304,60768,2022
+Rajasthan,Hariana,496116,91277,2022
+Karnataka,Kangayam,495674,82807,2019
+Rajasthan,Tharparkar,465589,63865,2015
+Madhya Pradesh,Sahiwal,332806,99111,2021
+Uttar Pradesh,Red Sindhi,70855,29551,2025
+Punjab,Hallikar,207948,87438,2021
+Karnataka,Ongole,143836,83300,2023
+Bihar,Hariana,124726,70792,2016
+Telangana,Tharparkar,301775,74608,2021
